@@ -6,10 +6,10 @@ Automated checks of the public Tezga endpoints. Updated every 30 minutes.
 
 | Endpoint | Status | Code | Response | Uptime |
 | --- | --- | --- | --- | --- |
-| 🟢 Website | Operational | 200 | 808 ms | 99.58% |
-| 🟢 Developer docs | Operational | 200 | 393 ms | 100.00% |
-| 🟢 OpenAPI spec | Operational | 200 | 394 ms | 100.00% |
+| 🟢 Website | Operational | 200 | 471 ms | 99.58% |
+| 🟢 Developer docs | Operational | 200 | 395 ms | 100.00% |
+| 🟢 OpenAPI spec | Operational | 200 | 202 ms | 100.00% |
 
-Last checked: 2026-12-17T16:59:53.117Z
+Last checked: 2026-12-17T20:59:19.218Z
 
 Live page: https://gosimple-agency.github.io/status/
